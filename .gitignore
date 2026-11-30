@@ -1,0 +1,40 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Data / media (sample reels are personal test data, not committed)
+samples/
+*.mp4
+*.mov
+frames/
+*.sqlite
+*.sqlite-*
+*.db
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Private notes and drafts (never committed)
+private/
+
+# Demo video sources and renders (includes a browser profile)
+brag-output/

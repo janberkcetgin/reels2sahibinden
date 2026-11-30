@@ -1,0 +1,19 @@
+# Only pyproject.toml, app/ and data/ are needed in the image.
+.env
+.env.*
+.git/
+.venv/
+venv/
+.claude/
+samples/
+tests/
+scripts/
+frames/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+*.sqlite
+*.sqlite-*
+*.db
+*.mp4
+*.mov

@@ -1,0 +1,1 @@
+"""Listing-site adapters."""

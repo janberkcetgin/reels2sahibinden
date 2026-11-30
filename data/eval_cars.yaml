@@ -1,0 +1,41 @@
+# Cars in the Wikimedia Commons test set (scripts/fetch_commons.py).
+# category:  Commons category to pick photos from
+# aliases:   other accepted spellings of the model, also used to match file names
+# series:    generation, as named by the category (null if the category does not say)
+# series_aliases: other names of that generation, as listed by English Wikipedia (2026-11-23)
+- {make: Fiat, model: Egea, aliases: [Tipo, Aegea], series: null, category: Fiat Tipo sedan}
+- {make: Fiat, model: Egea, aliases: [Tipo, Aegea], series: null, category: Fiat Tipo (type 356) hatchback}
+- {make: Fiat, model: Egea Cross, aliases: [Tipo Cross], series: null, category: Fiat Tipo Cross}
+- {make: Renault, model: Clio, series: IV, series_aliases: [X98], category: Renault Clio IV}
+- {make: Renault, model: Clio, series: V, series_aliases: [BJA], category: Renault Clio V}
+- {make: Renault, model: Megane, series: III, series_aliases: [X95, BZ], category: Renault Mégane III}
+- {make: Renault, model: Megane, series: IV, series_aliases: [XFB, BFB, LFF, KFB], category: Renault Mégane IV}
+- {make: Renault, model: Captur, series: I, series_aliases: [J87], category: Renault Captur I}
+- {make: Renault, model: Kadjar, series: null, category: Renault Kadjar}
+- {make: Renault, model: Austral, series: null, category: Renault Austral}
+- {make: Dacia, model: Duster, series: I, series_aliases: [HS], category: Dacia Duster I}
+- {make: Dacia, model: Duster, series: II, series_aliases: [HM], category: Dacia Duster II}
+- {make: Dacia, model: Sandero, series: III, series_aliases: [BJI], category: Dacia Sandero III}
+- {make: Volkswagen, model: Passat, series: B7, category: Volkswagen Passat B7}
+- {make: Volkswagen, model: Passat, series: B8, series_aliases: [3G], category: Volkswagen Passat B8}
+- {make: Volkswagen, model: Golf, series: VII, series_aliases: [5G], category: Volkswagen Golf VII}
+- {make: Volkswagen, model: Golf, series: VIII, series_aliases: [CD1], category: Volkswagen Golf VIII}
+- {make: Volkswagen, model: Polo, series: VI, series_aliases: [AW], category: Volkswagen Polo VI}
+- {make: Toyota, model: Corolla, series: E210, series_aliases: [XII], category: "Toyota Corolla (E210, Europe) sedan"}
+- {make: Honda, model: Civic, series: null, category: Honda Civic (2015) sedan}
+- {make: Hyundai, model: i20, series: BC3, series_aliases: [III], category: Hyundai i20 (BC3)}
+- {make: Kia, model: Sportage, series: NQ5, series_aliases: [V], category: Kia Sportage (NQ5)}
+- {make: Ford, model: Focus, series: IV, series_aliases: [C519], category: Ford Focus Mk IV}
+- {make: Opel, model: Astra, series: K, series_aliases: [B15, B16, V], category: Opel Astra K}
+- {make: Peugeot, model: "208", series: null, category: Peugeot 208 B}
+- {make: Peugeot, model: "3008", series: null, category: Peugeot 3008 B}
+- {make: Skoda, model: Octavia, series: III, series_aliases: [5E], category: Škoda Octavia III}
+- {make: Skoda, model: Superb, series: III, series_aliases: [B8, 3V], category: Škoda Superb III}
+- {make: Nissan, model: Qashqai, series: J11, series_aliases: [II], category: Nissan Qashqai (J11)}
+- {make: Audi, model: A3, series: 8V, series_aliases: [III], category: Audi A3 8V}
+- {make: BMW, model: 3 Series, aliases: [3 Serisi, 3er, 316, 318, 320, 328, 330, 340], series: G20, category: BMW G20}
+- {make: BMW, model: 5 Series, aliases: [5 Serisi, 5er, 518, 520, 525, 530, 540], series: G30, category: BMW G30}
+- {make: Mercedes-Benz, model: C Class, aliases: [C-Class, C-Klasse, C Serisi, C 180, C 200, C 220, C 300], series: W206, category: Mercedes-Benz W206}
+- {make: Tesla, model: Model Y, series: null, category: Tesla Model Y}
+- {make: Togg, model: T10X, aliases: [C-SUV], series: null, category: Togg T10X}
+- {make: Tofas, model: Sahin, series: null, category: Tofaş Şahin}

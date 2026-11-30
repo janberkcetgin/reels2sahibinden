@@ -1,0 +1,31 @@
+{
+  "object": "instagram",
+  "entry": [
+    {
+      "time": 1700000000000,
+      "id": "17840000000000001",
+      "messaging": [
+        {
+          "sender": {
+            "id": "1000000000000001"
+          },
+          "recipient": {
+            "id": "17840000000000001"
+          },
+          "timestamp": 1700000000000,
+          "message": {
+            "mid": "fake-mid-1",
+            "attachments": [
+              {
+                "type": "video",
+                "payload": {
+                  "url": "https://lookaside.fbsbx.com/ig_messaging_cdn/?asset_id=1&signature=fake"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

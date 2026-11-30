@@ -1,0 +1,689 @@
+# sahibinden.com categories, for app/marketplaces/sahibinden.py.
+# pages:    the make's own pages (car / suv / van / bus = minibuses); only confirmed ones are listed
+# path:     the model's page. Not derivable from the names: SUVs and vans have a
+#           prefix, some models live in a group (M3 is under M Serisi)
+# verified: true if a search engine listed that address, or a page below it, as a
+#           Turkish sahibinden.com page, or it was opened by hand in a browser
+#           (2026-11-23). False entries are guesses and are never linked; the make's
+#           page is used instead
+# aliases:  other names of the same model. Case, accents, spaces, punctuation and
+#           Series/Class/Serisi are ignored anyway. Never alias a model that has its
+#           own page on the site (Megane E-Tech is not Megane)
+makes:
+  - name: Alfa Romeo
+    aliases: [Alfa]
+    pages: {car: alfa-romeo, suv: arazi-suv-pickup-alfa-romeo}
+    models:
+      - {name: Giulia, aliases: [], path: alfa-romeo-giulia, verified: true}
+      - {name: Giulietta, aliases: [], path: alfa-romeo-giulietta, verified: true}
+      - {name: Stelvio, aliases: [], path: arazi-suv-pickup-alfa-romeo-stelvio, verified: true}
+
+  - name: Aston Martin
+    aliases: [Aston]
+    pages: {car: aston-martin, suv: arazi-suv-pickup-aston-martin}
+    models:
+      - {name: Vantage, aliases: [], path: aston-martin-vantage, verified: true}
+      - {name: DB11, aliases: [], path: aston-martin-db11, verified: true}
+      - {name: Rapide, aliases: [], path: aston-martin-rapide, verified: true}
+      - {name: DBX, aliases: [], path: arazi-suv-pickup-aston-martin-dbx, verified: true}
+
+  - name: Audi
+    aliases: []
+    pages: {car: audi, suv: arazi-suv-pickup-audi}
+    models:
+      - {name: A1, aliases: [], path: audi-a1, verified: true}
+      - {name: A3, aliases: [], path: audi-a3, verified: true}
+      - {name: A4, aliases: [], path: audi-a4, verified: true}
+      - {name: A5, aliases: [], path: audi-a5, verified: true}
+      - {name: A6, aliases: [], path: audi-a6, verified: true}
+      - {name: A7, aliases: [], path: audi-a7, verified: true}
+      - {name: A8, aliases: [], path: audi-a8, verified: true}
+      - {name: R8, aliases: [R8 V10, R8 Spyder], path: audi-r8, verified: true}
+      - {name: TT, aliases: [TTS, TT RS], path: audi-tt, verified: true}
+      - {name: S3, aliases: [], path: audi-s-serisi-s3, verified: true}
+      - {name: S4, aliases: [], path: audi-s-serisi-s4, verified: true}
+      - {name: S5, aliases: [], path: audi-s-serisi-s5, verified: true}
+      - {name: S6, aliases: [], path: audi-s-serisi-s6, verified: true}
+      - {name: S7, aliases: [], path: audi-s-serisi-s7, verified: true}
+      - {name: S8, aliases: [], path: audi-s-serisi-s8, verified: true}
+      - {name: RS 3, aliases: [], path: audi-rs-rs-3, verified: true}
+      - {name: RS 4, aliases: [], path: audi-rs-rs-4, verified: true}
+      - {name: RS 5, aliases: [], path: audi-rs-rs-5, verified: true}
+      - {name: RS 6, aliases: [RS 6 Avant], path: audi-rs-rs-6, verified: true}
+      - {name: RS 7, aliases: [], path: audi-rs-rs-7, verified: true}
+      - {name: e-tron GT, aliases: [RS e-tron GT], path: audi-e-tron-gt, verified: true}
+      - {name: Q2, aliases: [], path: arazi-suv-pickup-audi-q2, verified: true}
+      - {name: Q3, aliases: [], path: arazi-suv-pickup-audi-q3, verified: true}
+      - {name: Q5, aliases: [], path: arazi-suv-pickup-audi-q5, verified: true}
+      - {name: Q7, aliases: [], path: arazi-suv-pickup-audi-q7, verified: true}
+      - {name: Q8, aliases: [], path: arazi-suv-pickup-audi-q8, verified: true}
+      - {name: RS Q8, aliases: [], path: arazi-suv-pickup-audi-rs-q8, verified: true}
+      - {name: e-tron, aliases: [], path: arazi-suv-pickup-audi-e-tron, verified: true}
+      - {name: Q8 e-tron, aliases: [], path: arazi-suv-pickup-audi-q8-e-tron, verified: true}
+      - {name: Q4 e-tron, aliases: [], path: arazi-suv-pickup-audi-q4-e-tron, verified: true}
+      - {name: RS Q3, aliases: [], path: arazi-suv-pickup-audi-rs-q3, verified: true}
+
+  - name: Bentley
+    aliases: []
+    pages: {car: bentley, suv: arazi-suv-pickup-bentley}
+    models:
+      - {name: Continental, aliases: [Continental GT, Continental GTC], path: bentley-continental, verified: true}
+      - {name: Flying Spur, aliases: [], path: bentley-flying-spur, verified: true}
+      - {name: Bentayga, aliases: [], path: arazi-suv-pickup-bentley-bentayga, verified: true}
+
+  - name: BMW
+    aliases: []
+    pages: {car: bmw, suv: arazi-suv-pickup-bmw}
+    models:
+      - {name: 1 Serisi, aliases: [116i, 118i, 120i, 116d, 118d, 120d, 1er, "116", "118", "120"], path: bmw-1-serisi, verified: true}
+      - {name: 2 Serisi, aliases: [216i, 218i, 220i, 216d, 218d, 220d, 2er, "216", "218", "220"], path: bmw-2-serisi, verified: true}
+      - {name: 3 Serisi, aliases: [316i, 318i, 320i, 320d, 328i, 330i, 340i, 3er, "316", "318", "320", "328", "330", "340"], path: bmw-3-serisi, verified: true}
+      - {name: 4 Serisi, aliases: [418i, 420i, 420d, 428i, 430i, 4er, "418", "420", "428", "430"], path: bmw-4-serisi, verified: true}
+      - {name: 5 Serisi, aliases: [520i, 520d, 525d, 530i, 530d, 540i, 5er, "518", "520", "525", "530", "540"], path: bmw-5-serisi, verified: true}
+      - {name: 7 Serisi, aliases: [730i, 730d, 740i, 740d, 750i, 7er, "730", "740", "750"], path: bmw-7-serisi, verified: true}
+      - {name: 8 Serisi, aliases: [840i, 840d, 850i, 8er, "840", "850"], path: bmw-8-serisi, verified: true}
+      - {name: Z4, aliases: [Z4 sDrive], path: bmw-z-serisi-z4, verified: true}
+      - {name: i4, aliases: [i4 eDrive40, i4 M50], path: bmw-i-serisi-i4, verified: true}
+      - {name: i8, aliases: [], path: bmw-i-serisi-i8, verified: true}
+      - {name: M8, aliases: [M8 Competition, M8 Gran Coupe], path: bmw-m-serisi-m8, verified: true}
+      - {name: M3, aliases: [M3 Competition], path: bmw-m-serisi-m3, verified: true}
+      - {name: M2, aliases: [M2 Competition], path: bmw-m-serisi-m2, verified: true}
+      - {name: M4, aliases: [M4 Competition], path: bmw-m-serisi-m4, verified: true}
+      - {name: M5, aliases: [M5 Competition], path: bmw-m-serisi-m5, verified: true}
+      - {name: X1, aliases: [], path: arazi-suv-pickup-bmw-x1, verified: true}
+      - {name: X3, aliases: [], path: arazi-suv-pickup-bmw-x3, verified: true}
+      - {name: X5, aliases: [], path: arazi-suv-pickup-bmw-x5, verified: true}
+      - {name: X2, aliases: [], path: arazi-suv-pickup-bmw-x2, verified: true}
+      - {name: X4, aliases: [], path: arazi-suv-pickup-bmw-x4, verified: true}
+      - {name: X6, aliases: [], path: arazi-suv-pickup-bmw-x6, verified: true}
+      - {name: X7, aliases: [], path: arazi-suv-pickup-bmw-x7, verified: true}
+      - {name: iX, aliases: [iX xDrive40, iX xDrive50], path: arazi-suv-pickup-bmw-ix, verified: true}
+      - {name: 6 Serisi, aliases: [], path: bmw-6-serisi, verified: true}
+      - {name: Z3, aliases: [], path: bmw-z-serisi-z3, verified: true}
+      - {name: i3, aliases: [], path: bmw-i-serisi-i3, verified: true}
+      - {name: i7, aliases: [], path: bmw-i-serisi-i7, verified: true}
+      - {name: M6, aliases: [], path: bmw-m-serisi-m6, verified: true}
+
+  - name: BYD
+    aliases: []
+    pages: {car: byd, suv: arazi-suv-pickup-byd}
+    models:
+      - {name: Atto 3, aliases: [Atto 3 EV], path: arazi-suv-pickup-byd-atto-3, verified: true}
+      - {name: Seal, aliases: [], path: byd-seal, verified: true}
+      - {name: Seal U, aliases: [Seal U DM-i], path: arazi-suv-pickup-byd-seal-u, verified: true}
+      - {name: Dolphin, aliases: [], path: byd-dolphin, verified: true}
+      - {name: Han, aliases: [], path: byd-han, verified: true}
+      - {name: Sealion 7, aliases: [], path: arazi-suv-pickup-byd-sealion-7, verified: true}
+
+  - name: Chery
+    aliases: [Omoda]
+    pages: {suv: arazi-suv-pickup-chery}
+    models:
+      - {name: Tiggo 7 Pro, aliases: [], path: arazi-suv-pickup-chery-tiggo-7-pro, verified: true}
+      - {name: Tiggo 8 Pro, aliases: [], path: arazi-suv-pickup-chery-tiggo-8-pro, verified: true}
+      - {name: Tiggo 8 Pro Max, aliases: [], path: arazi-suv-pickup-chery-tiggo-8-pro-max, verified: true}
+      - {name: Omoda 5, aliases: [], path: arazi-suv-pickup-chery-omoda-5, verified: true}
+
+  - name: Chevrolet
+    aliases: [Chevy]
+    pages: {car: chevrolet, suv: arazi-suv-pickup-chevrolet}
+    models:
+      - {name: Cruze, aliases: [], path: chevrolet-cruze, verified: true}
+      - {name: Aveo, aliases: [], path: chevrolet-aveo, verified: true}
+      - {name: Spark, aliases: [], path: chevrolet-spark, verified: true}
+      - {name: Captiva, aliases: [], path: arazi-suv-pickup-chevrolet-captiva, verified: true}
+
+  - name: Citroen
+    aliases: []
+    pages: {car: citroen, suv: arazi-suv-pickup-citroen, van: minivan-panelvan-citroen}
+    models:
+      - {name: C3, aliases: [], path: citroen-c3, verified: true}
+      - {name: C4, aliases: [], path: citroen-c4, verified: true}
+      - {name: C-Elysee, aliases: [Elysee], path: citroen-c-elysee, verified: true}
+      - {name: C3 Aircross, aliases: [], path: arazi-suv-pickup-citroen-c3-aircross, verified: true}
+      - {name: Berlingo, aliases: [], path: minivan-panelvan-citroen-berlingo, verified: true}
+      - {name: C5 Aircross, aliases: [], path: arazi-suv-pickup-citroen-c5-aircross, verified: true}
+      - {name: C5, aliases: [], path: citroen-c5, verified: true}
+      - {name: C1, aliases: [], path: citroen-c1, verified: true}
+      - {name: Nemo, aliases: [], path: minivan-panelvan-citroen-nemo, verified: true}
+      - {name: Jumpy, aliases: [], path: minivan-panelvan-citroen-jumpy, verified: true}
+      - {name: C4 Cactus, aliases: [], path: citroen-c4-cactus, verified: true}
+
+  - name: Cupra
+    aliases: []
+    pages: {car: cupra, suv: arazi-suv-pickup-cupra}
+    models:
+      - {name: Formentor, aliases: [], path: arazi-suv-pickup-cupra-formentor, verified: true}
+      - {name: Leon, aliases: [], path: cupra-leon, verified: true}
+      - {name: Born, aliases: [], path: cupra-born, verified: true}
+      - {name: Ateca, aliases: [], path: arazi-suv-pickup-cupra-ateca, verified: true}
+
+  - name: Dacia
+    aliases: []
+    pages: {car: dacia, suv: arazi-suv-pickup-dacia, van: minivan-panelvan-dacia}
+    models:
+      - {name: Duster, aliases: [], path: arazi-suv-pickup-dacia-duster, verified: true}
+      - {name: Sandero, aliases: [Sandero Stepway], path: dacia-sandero, verified: true}
+      - {name: Jogger, aliases: [], path: dacia-jogger, verified: true}
+      - {name: Logan, aliases: [Logan MCV], path: dacia-logan, verified: true}
+      - {name: Lodgy, aliases: [], path: dacia-lodgy, verified: true}
+      - {name: Dokker, aliases: [], path: minivan-panelvan-dacia-dokker, verified: true}
+      - {name: Spring, aliases: [], path: arazi-suv-pickup-dacia-spring, verified: true}
+
+  - name: DS
+    aliases: [DS Automobiles]
+    pages: {car: ds-automobiles, suv: arazi-suv-pickup-ds-automobiles}
+    models:
+      - {name: DS 3, aliases: [], path: ds-automobiles-ds-3, verified: true}
+      - {name: DS 3 Crossback, aliases: [], path: arazi-suv-pickup-ds-automobiles-ds-3-crossback, verified: true}
+      - {name: DS 4, aliases: [], path: ds-automobiles-ds-4, verified: true}
+      - {name: DS 7 Crossback, aliases: [], path: arazi-suv-pickup-ds-automobiles-ds-7-crossback, verified: true}
+
+  - name: Ferrari
+    aliases: []
+    pages: {car: ferrari, suv: arazi-suv-pickup-ferrari}
+    models:
+      - {name: SF90, aliases: [SF90 Stradale, SF90 Spider], path: ferrari-sf90, verified: true}
+      - {name: 812 GTS, aliases: [], path: ferrari-812-gts, verified: true}
+      - {name: 458 Spider, aliases: [], path: ferrari-458-spider, verified: true}
+      - {name: "488", aliases: [488 GTB, 488 Spider, 488 Pista], path: ferrari-488, verified: true}
+      - {name: F8, aliases: [F8 Tributo, F8 Spider], path: ferrari-f8, verified: true}
+      - {name: "296", aliases: [296 GTB, 296 GTS], path: ferrari-296, verified: true}
+      - {name: California, aliases: [California T], path: ferrari-california, verified: true}
+      - {name: Roma, aliases: [Roma Spider], path: ferrari-roma, verified: true}
+      - {name: Portofino, aliases: [Portofino M], path: ferrari-portofino, verified: true}
+      - {name: Purosangue, aliases: [], path: arazi-suv-pickup-ferrari-purosangue, verified: true}
+      - {name: 812 Superfast, aliases: [], path: ferrari-812-superfast, verified: true}
+
+  - name: Fiat
+    aliases: []
+    pages: {car: fiat, suv: arazi-suv-pickup-fiat, van: minivan-panelvan-fiat}
+    models:
+      - {name: Egea, aliases: [Tipo, Aegea], path: fiat-egea, verified: true}
+      - {name: Egea Cross, aliases: [Tipo Cross], path: arazi-suv-pickup-fiat-egea-cross, verified: true}
+      - {name: Linea, aliases: [], path: fiat-linea, verified: true}
+      - {name: Punto, aliases: [], path: fiat-punto, verified: true}
+      - {name: 500L, aliases: [], path: fiat-500-ailesi-500l, verified: true}
+      - {name: 500X, aliases: [], path: arazi-suv-pickup-fiat-500-x, verified: true}
+      - {name: Doblo Combi, aliases: [], path: minivan-panelvan-fiat-doblo-combi, verified: true}
+      - {name: Doblo Cargo, aliases: [], path: minivan-panelvan-fiat-doblo-cargo, verified: true}
+      - {name: Fiorino Combi, aliases: [], path: minivan-panelvan-fiat-fiorino-combi, verified: true}
+      - {name: Palio, aliases: [], path: fiat-palio, verified: true}
+      - {name: "500", aliases: [Fiat 500, 500C], path: fiat-500-ailesi, verified: true}
+      - {name: Panda, aliases: [], path: fiat-panda, verified: true}
+      - {name: Albea, aliases: [], path: fiat-albea, verified: true}
+      - {name: Bravo, aliases: [], path: fiat-bravo, verified: true}
+      - {name: Fiorino Cargo, aliases: [], path: minivan-panelvan-fiat-fiorino-cargo, verified: true}
+      - {name: Ducato, aliases: [], path: minivan-panelvan-fiat-ducato, verified: true}
+      - {name: Tempra, aliases: [], path: fiat-tempra, verified: true}
+      - {name: Uno, aliases: [], path: fiat-uno, verified: true}
+      - {name: Marea, aliases: [], path: fiat-marea, verified: true}
+      - {name: Siena, aliases: [], path: fiat-siena, verified: true}
+      - {name: Regata, aliases: [], path: fiat-regata, verified: true}
+      - {name: Stilo, aliases: [], path: fiat-stilo, verified: true}
+
+  - name: Ford
+    aliases: []
+    pages: {car: ford, suv: arazi-suv-pickup-ford, van: minivan-panelvan-ford}
+    models:
+      - {name: Focus, aliases: [], path: ford-focus, verified: true}
+      - {name: Fiesta, aliases: [], path: ford-fiesta, verified: true}
+      - {name: Mondeo, aliases: [], path: ford-mondeo, verified: true}
+      - {name: Mustang, aliases: [Mustang GT], path: ford-mustang, verified: true}
+      - {name: Puma, aliases: [], path: arazi-suv-pickup-ford-puma, verified: true}
+      - {name: Kuga, aliases: [], path: arazi-suv-pickup-ford-kuga, verified: true}
+      - {name: Ranger, aliases: [], path: arazi-suv-pickup-ford-ranger, verified: true}
+      - {name: Tourneo Courier, aliases: [], path: minivan-panelvan-ford-tourneo-courier, verified: true}
+      - {name: Transit Courier, aliases: [], path: minivan-panelvan-ford-transit-courier, verified: true}
+      - {name: Tourneo Connect, aliases: [], path: minivan-panelvan-ford-tourneo-connect, verified: true}
+      - {name: EcoSport, aliases: [Eco Sport], path: arazi-suv-pickup-ford-ecosport, verified: true}
+      - {name: Transit, aliases: [], path: minivan-panelvan-ford-transit, verified: true}
+      - {name: C-Max, aliases: [CMax], path: ford-c-max, verified: true}
+      - {name: S-Max, aliases: [SMax], path: ford-s-max, verified: true}
+      - {name: Ka, aliases: [], path: ford-ka, verified: true}
+      - {name: Escort, aliases: [], path: ford-escort, verified: true}
+      - {name: Taunus, aliases: [], path: ford-taunus, verified: true}
+      - {name: Mustang Mach-E, aliases: [Mach-E], path: arazi-suv-pickup-ford-mustang-mach-e, verified: true}
+      - {name: Tourneo Custom, aliases: [], path: minivan-panelvan-ford-tourneo-custom, verified: true}
+
+  - name: Honda
+    aliases: []
+    pages: {car: honda, suv: arazi-suv-pickup-honda}
+    models:
+      - {name: Civic, aliases: [], path: honda-civic, verified: true}
+      - {name: City, aliases: [], path: honda-city, verified: true}
+      - {name: Accord, aliases: [], path: honda-accord, verified: true}
+      - {name: CR-V, aliases: [], path: arazi-suv-pickup-honda-cr-v, verified: true}
+      - {name: Jazz, aliases: [], path: honda-jazz, verified: true}
+      - {name: HR-V, aliases: [HRV], path: arazi-suv-pickup-honda-hr-v, verified: true}
+      - {name: S2000, aliases: [], path: honda-s2000, verified: true}
+
+  - name: Hyundai
+    aliases: []
+    pages: {car: hyundai, suv: arazi-suv-pickup-hyundai}
+    models:
+      - {name: i20, aliases: [], path: hyundai-i20, verified: true}
+      - {name: i20 N, aliases: [], path: hyundai-i20-n, verified: true}
+      - {name: i10, aliases: [], path: hyundai-i10, verified: true}
+      - {name: i30, aliases: [], path: hyundai-i30, verified: true}
+      - {name: Accent Blue, aliases: [], path: hyundai-accent-blue, verified: true}
+      - {name: Elantra, aliases: [], path: hyundai-elantra, verified: true}
+      - {name: Tucson, aliases: [Tuscon], path: arazi-suv-pickup-hyundai-tucson, verified: true}
+      - {name: Bayon, aliases: [], path: arazi-suv-pickup-hyundai-bayon, verified: true}
+      - {name: Kona, aliases: [], path: arazi-suv-pickup-hyundai-kona, verified: true}
+      - {name: ix35, aliases: [IX35], path: arazi-suv-pickup-hyundai-ix35, verified: true}
+      - {name: Santa Fe, aliases: [Santafe], path: arazi-suv-pickup-hyundai-santa-fe, verified: true}
+      - {name: Ioniq 5, aliases: [Ioniq5], path: arazi-suv-pickup-hyundai-ioniq-5, verified: true}
+      - {name: Accent, aliases: [Accent Era, Accent Admire], path: hyundai-accent, verified: true}
+      - {name: Getz, aliases: [], path: hyundai-getz, verified: true}
+      - {name: i40, aliases: [], path: hyundai-i40, verified: true}
+      - {name: Ioniq, aliases: [], path: hyundai-ioniq, verified: true}
+      - {name: Ioniq 6, aliases: [Ioniq6], path: hyundai-ioniq-6, verified: true}
+
+  - name: Jaguar
+    aliases: []
+    pages: {car: jaguar, suv: arazi-suv-pickup-jaguar}
+    models:
+      - {name: XE, aliases: [], path: jaguar-xe, verified: true}
+      - {name: XF, aliases: [], path: jaguar-xf, verified: true}
+      - {name: XJ, aliases: [], path: jaguar-xj, verified: true}
+      - {name: F-Type, aliases: [F Type], path: jaguar-f-type, verified: true}
+      - {name: F-Pace, aliases: [], path: arazi-suv-pickup-jaguar-f-pace, verified: true}
+      - {name: E-Pace, aliases: [], path: arazi-suv-pickup-jaguar-e-pace, verified: true}
+      - {name: I-Pace, aliases: [], path: arazi-suv-pickup-jaguar-i-pace, verified: true}
+
+  - name: Jeep
+    aliases: []
+    pages: {suv: arazi-suv-pickup-jeep}
+    models:
+      - {name: Renegade, aliases: [], path: arazi-suv-pickup-jeep-renegade, verified: true}
+      - {name: Compass, aliases: [], path: arazi-suv-pickup-jeep-compass, verified: true}
+      - {name: Wrangler, aliases: [], path: arazi-suv-pickup-jeep-wrangler, verified: true}
+      - {name: Grand Cherokee, aliases: [], path: arazi-suv-pickup-jeep-grand-cherokee, verified: true}
+      - {name: Cherokee, aliases: [], path: arazi-suv-pickup-jeep-cherokee, verified: true}
+      - {name: Avenger, aliases: [], path: arazi-suv-pickup-jeep-avenger, verified: true}
+
+  - name: Kia
+    aliases: []
+    pages: {car: kia, suv: arazi-suv-pickup-kia}
+    models:
+      - {name: Ceed, aliases: [], path: kia-ceed, verified: true}
+      - {name: Rio, aliases: [], path: kia-rio, verified: true}
+      - {name: Picanto, aliases: [], path: kia-picanto, verified: true}
+      - {name: Sportage, aliases: [], path: arazi-suv-pickup-kia-sportage, verified: true}
+      - {name: Sorento, aliases: [], path: arazi-suv-pickup-kia-sorento, verified: true}
+      - {name: Stonic, aliases: [], path: arazi-suv-pickup-kia-stonic, verified: true}
+      - {name: Niro, aliases: [], path: arazi-suv-pickup-kia-niro, verified: true}
+      - {name: Cerato, aliases: [], path: kia-cerato, verified: true}
+      - {name: EV6, aliases: [], path: arazi-suv-pickup-kia-ev6, verified: true}
+      - {name: XCeed, aliases: [], path: arazi-suv-pickup-kia-xceed, verified: true}
+      - {name: Soul, aliases: [], path: arazi-suv-pickup-kia-soul, verified: true}
+      - {name: EV9, aliases: [], path: arazi-suv-pickup-kia-ev9, verified: true}
+      - {name: Venga, aliases: [], path: kia-venga, verified: true}
+
+  - name: Lamborghini
+    aliases: [Lambo]
+    pages: {car: lamborghini, suv: arazi-suv-pickup-lamborghini}
+    models:
+      - {name: Huracan, aliases: [], path: lamborghini-huracan, verified: true}
+      - {name: Aventador, aliases: [Aventador S, Aventador SVJ], path: lamborghini-aventador, verified: true}
+      - {name: Urus, aliases: [Urus S, Urus Performante], path: arazi-suv-pickup-lamborghini-urus, verified: true}
+      - {name: Gallardo, aliases: [], path: lamborghini-gallardo, verified: true}
+      - {name: Revuelto, aliases: [], path: lamborghini-revuelto, verified: true}
+      - {name: Murcielago, aliases: [], path: lamborghini-murcielago, verified: true}
+
+  - name: Land Rover
+    aliases: [Range Rover]
+    pages: {suv: arazi-suv-pickup-land-rover}
+    models:
+      - {name: Range Rover, aliases: [Range Rover Vogue, Range Rover Autobiography], path: arazi-suv-pickup-land-rover-range-rover, verified: true}
+      - {name: Range Rover Velar, aliases: [Velar], path: arazi-suv-pickup-land-rover-range-rover-velar, verified: true}
+      - {name: Range Rover Sport, aliases: [], path: arazi-suv-pickup-land-rover-range-rover-sport, verified: true}
+      - {name: Range Rover Evoque, aliases: [Evoque], path: arazi-suv-pickup-land-rover-range-rover-evoque, verified: true}
+      - {name: Defender, aliases: [], path: arazi-suv-pickup-land-rover-defender, verified: true}
+      - {name: Freelander, aliases: [], path: arazi-suv-pickup-land-rover-freelander, verified: true}
+      - {name: Discovery, aliases: [], path: arazi-suv-pickup-land-rover-discovery, verified: true}
+      - {name: Discovery Sport, aliases: [], path: arazi-suv-pickup-land-rover-discovery-sport, verified: true}
+
+  - name: Maserati
+    aliases: []
+    pages: {car: maserati, suv: arazi-suv-pickup-maserati}
+    models:
+      - {name: Levante, aliases: [], path: arazi-suv-pickup-maserati-levante, verified: true}
+      - {name: Ghibli, aliases: [], path: maserati-ghibli, verified: true}
+      - {name: Quattroporte, aliases: [], path: maserati-quattroporte, verified: true}
+      - {name: Grecale, aliases: [], path: arazi-suv-pickup-maserati-grecale, verified: true}
+
+  - name: Mazda
+    aliases: []
+    pages: {car: mazda, suv: arazi-suv-pickup-mazda}
+    models:
+      - {name: "3", aliases: [], path: mazda-3, verified: true}
+      - {name: "6", aliases: [], path: mazda-6, verified: true}
+      - {name: CX-5, aliases: [], path: arazi-suv-pickup-mazda-cx-5, verified: true}
+      - {name: CX-3, aliases: [], path: arazi-suv-pickup-mazda-cx-3, verified: true}
+
+  - name: McLaren
+    aliases: [Mc Laren]
+    pages: {car: mclaren}
+    models: []
+
+  - name: Mercedes-Benz
+    aliases: [Mercedes, Mercedes-AMG, Mercedes-Maybach, AMG, Maybach]
+    pages: {car: mercedes-benz, suv: arazi-suv-pickup-mercedes-benz, van: minivan-panelvan-mercedes-benz, bus: ticari-araclar-minibus-midibus-mercedes-benz}
+    models:
+      - {name: A Serisi, aliases: [A, A 160, A 180, A 200, A 220, A 250, A 35 AMG, A 45 AMG, AMG A 45], path: mercedes-benz-a-serisi, verified: true}
+      - {name: C Serisi, aliases: [C, C Serisi AMG, C 180, C 200, C 220, C 250, C 300, C 63 AMG, AMG C 63, C 43 AMG], path: mercedes-benz-c-serisi, verified: true}
+      - {name: E Serisi, aliases: [E, E Serisi AMG, E 180, E 200, E 220, E 250, E 300, E 350, E 400, E 63 AMG, AMG E 63], path: mercedes-benz-e-serisi, verified: true}
+      - {name: S Serisi, aliases: [S, S Serisi AMG, S 350, S 400, S 500, S 560, S 580, S 63 AMG, AMG S 63], path: mercedes-benz-s-serisi, verified: true}
+      - {name: CLA, aliases: [CLA 180, CLA 200, CLA 220, CLA 250, CLA 45 AMG, AMG CLA 45], path: mercedes-benz-cla, verified: true}
+      - {name: G Serisi, aliases: [G, G Serisi AMG, G Wagon, G 63 AMG, AMG G 63, G 63, Mercedes-AMG G 63, G 350, G 400, G 500], path: arazi-suv-pickup-mercedes-benz-g-serisi, verified: true}
+      - {name: GLC, aliases: [GLC 180, GLC 200, GLC 220, GLC 250, GLC 300, GLC 63 AMG], path: arazi-suv-pickup-mercedes-benz-glc, verified: true}
+      - {name: AMG GT, aliases: [AMG GT 43, AMG GT 53, AMG GT 63, AMG GT 63 S, AMG GT S, AMG GT C, AMG GT R, AMG GT Black Series, AMG GT 4-Door, AMG GT 4-Door Coupe, AMG GT 63 S E Performance], path: mercedes-benz-amg-gt, verified: true}
+      - {name: CLS, aliases: [CLS 350, CLS 400, CLS 450, CLS 53 AMG, CLS 63 AMG], path: mercedes-benz-cls, verified: true}
+      - {name: SL, aliases: [SL 43 AMG, SL 55 AMG, SL 63 AMG, SL 500], path: mercedes-benz-sl, verified: true}
+      - {name: SLS AMG, aliases: [SLS], path: mercedes-benz-sls-amg, verified: true}
+      - {name: GLE, aliases: [GLE 250, GLE 300, GLE 350, GLE 400, GLE 450, GLE 53 AMG, GLE 63 AMG], path: arazi-suv-pickup-mercedes-benz-gle, verified: true}
+      - {name: GLE Coupe, aliases: [GLE 53 Coupe, GLE 63 Coupe], path: arazi-suv-pickup-mercedes-benz-gle-coupe, verified: true}
+      - {name: GLS, aliases: [GLS 350, GLS 400, GLS 450, GLS 580, GLS 63 AMG], path: arazi-suv-pickup-mercedes-benz-gls, verified: true}
+      - {name: GLB, aliases: [GLB 180, GLB 200, GLB 250], path: arazi-suv-pickup-mercedes-benz-glb, verified: true}
+      - {name: GLA, aliases: [GLA 180, GLA 200, GLA 220, GLA 45 AMG], path: arazi-suv-pickup-mercedes-benz-gla, verified: true}
+      - {name: Vito, aliases: [], path: minivan-panelvan-mercedes-benz-vito, verified: true}
+      - {name: V Serisi, aliases: [V 250, V 300], path: minivan-panelvan-mercedes-benz-v-class, verified: true}
+      - {name: Sprinter, aliases: [], path: ticari-araclar-minibus-midibus-mercedes-benz-sprinter, verified: true}
+      - {name: B Serisi, aliases: [], path: mercedes-benz-b-serisi, verified: true}
+      - {name: CLK, aliases: [], path: mercedes-benz-clk, verified: true}
+      - {name: SLK, aliases: [], path: mercedes-benz-slk, verified: true}
+      - {name: CLE, aliases: [], path: mercedes-benz-cle, verified: true}
+      - {name: EQS, aliases: [], path: mercedes-benz-eqs, verified: true}
+      - {name: EQE, aliases: [], path: mercedes-benz-eqe, verified: true}
+      - {name: ML, aliases: [M Serisi], path: arazi-suv-pickup-mercedes-benz-ml, verified: true}
+      - {name: GLK, aliases: [], path: arazi-suv-pickup-mercedes-benz-glk, verified: true}
+      - {name: EQA, aliases: [], path: arazi-suv-pickup-mercedes-benz-eqa, verified: true}
+      - {name: EQB, aliases: [], path: arazi-suv-pickup-mercedes-benz-eqb, verified: true}
+
+  - name: MG
+    aliases: [Morris Garages]
+    pages: {car: mg, suv: arazi-suv-pickup-mg}
+    models:
+      - {name: ZS, aliases: [], path: arazi-suv-pickup-mg-zs, verified: true}
+      - {name: ZS EV, aliases: [], path: arazi-suv-pickup-mg-zs-ev, verified: true}
+      - {name: HS, aliases: [], path: arazi-suv-pickup-mg-hs, verified: true}
+      - {name: MG4, aliases: [MG4 Electric], path: mg-mg4, verified: true}
+      - {name: MG3, aliases: [MG 3], path: mg-mg3, verified: true}
+      - {name: Marvel R, aliases: [], path: arazi-suv-pickup-mg-marvel-r, verified: true}
+
+  - name: Mini
+    aliases: []
+    pages: {car: mini, suv: arazi-suv-pickup-mini}
+    models:
+      - {name: Cooper, aliases: [], path: mini-cooper, verified: true}
+      - {name: Cooper Countryman, aliases: [Countryman], path: arazi-suv-pickup-mini-cooper-countryman, verified: true}
+
+  - name: Mitsubishi
+    aliases: []
+    pages: {car: mitsubishi, suv: arazi-suv-pickup-mitsubishi}
+    models:
+      - {name: Lancer, aliases: [], path: mitsubishi-lancer, verified: true}
+      - {name: L 200, aliases: [L200 Pickup], path: arazi-suv-pickup-mitsubishi-l-200, verified: true}
+      - {name: Outlander, aliases: [], path: arazi-suv-pickup-mitsubishi-outlander, verified: true}
+      - {name: ASX, aliases: [], path: arazi-suv-pickup-mitsubishi-asx, verified: true}
+      - {name: Eclipse Cross, aliases: [], path: arazi-suv-pickup-mitsubishi-eclipse-cross, verified: true}
+      - {name: Colt, aliases: [], path: mitsubishi-colt, verified: true}
+      - {name: Space Star, aliases: [], path: mitsubishi-space-star, verified: true}
+      - {name: Pajero, aliases: [], path: arazi-suv-pickup-mitsubishi-pajero, verified: true}
+
+  - name: Nissan
+    aliases: []
+    pages: {car: nissan, suv: arazi-suv-pickup-nissan}
+    models:
+      - {name: Qashqai, aliases: [Rogue Sport], path: arazi-suv-pickup-nissan-qashqai, verified: true}
+      - {name: Juke, aliases: [], path: arazi-suv-pickup-nissan-juke, verified: true}
+      - {name: X-Trail, aliases: [], path: arazi-suv-pickup-nissan-x-trail, verified: true}
+      - {name: Micra, aliases: [], path: nissan-micra, verified: true}
+      - {name: Primera, aliases: [], path: nissan-primera, verified: true}
+      - {name: Note, aliases: [], path: nissan-note, verified: true}
+      - {name: Almera, aliases: [], path: nissan-almera, verified: true}
+      - {name: Navara, aliases: [], path: arazi-suv-pickup-nissan-navara, verified: true}
+      - {name: GT-R, aliases: [], path: nissan-gt-r, verified: true}
+      - {name: 370Z, aliases: [], path: nissan-370-z, verified: true}
+      - {name: 350Z, aliases: [], path: nissan-350z, verified: true}
+      - {name: Sunny, aliases: [], path: nissan-sunny, verified: true}
+      - {name: Patrol, aliases: [], path: arazi-suv-pickup-nissan-patrol, verified: true}
+
+  - name: Opel
+    aliases: []
+    pages: {car: opel, suv: arazi-suv-pickup-opel, van: minivan-panelvan-opel}
+    models:
+      - {name: Astra, aliases: [], path: opel-astra, verified: true}
+      - {name: Corsa, aliases: [], path: opel-corsa, verified: true}
+      - {name: Insignia, aliases: [], path: opel-insignia, verified: true}
+      - {name: Mokka, aliases: [], path: arazi-suv-pickup-opel-mokka, verified: true}
+      - {name: Crossland X, aliases: [], path: arazi-suv-pickup-opel-crossland-x, verified: true}
+      - {name: Grandland, aliases: [], path: arazi-suv-pickup-opel-grandland, verified: true}
+      - {name: Vectra, aliases: [], path: opel-vectra, verified: true}
+      - {name: Zafira, aliases: [], path: opel-zafira, verified: true}
+      - {name: Meriva, aliases: [], path: opel-meriva, verified: true}
+      - {name: Combo, aliases: [], path: minivan-panelvan-opel-combo, verified: true}
+      - {name: Kadett, aliases: [], path: opel-kadett, verified: true}
+      - {name: Ascona, aliases: [], path: opel-ascona, verified: true}
+      - {name: Omega, aliases: [], path: opel-omega, verified: true}
+      - {name: Calibra, aliases: [], path: opel-calibra, verified: true}
+      - {name: Tigra, aliases: [], path: opel-tigra, verified: true}
+      - {name: Adam, aliases: [], path: opel-adam, verified: true}
+      - {name: Antara, aliases: [], path: arazi-suv-pickup-opel-antara, verified: true}
+
+  - name: Peugeot
+    aliases: []
+    pages: {car: peugeot, suv: arazi-suv-pickup-peugeot, van: minivan-panelvan-peugeot}
+    models:
+      - {name: "208", aliases: [], path: peugeot-208, verified: true}
+      - {name: e-208, aliases: [], path: peugeot-e-208, verified: true}
+      - {name: "308", aliases: [], path: peugeot-308, verified: true}
+      - {name: "301", aliases: [], path: peugeot-301, verified: true}
+      - {name: "508", aliases: [], path: peugeot-508, verified: true}
+      - {name: "2008", aliases: [], path: arazi-suv-pickup-peugeot-2008, verified: true}
+      - {name: "3008", aliases: [], path: arazi-suv-pickup-peugeot-3008, verified: true}
+      - {name: "5008", aliases: [], path: arazi-suv-pickup-peugeot-5008, verified: true}
+      - {name: "206", aliases: [], path: peugeot-206, verified: true}
+      - {name: Partner, aliases: [], path: minivan-panelvan-peugeot-partner, verified: true}
+      - {name: Rifter, aliases: [], path: minivan-panelvan-peugeot-rifter, verified: true}
+      - {name: "207", aliases: [], path: peugeot-207, verified: true}
+      - {name: "306", aliases: [], path: peugeot-306, verified: true}
+      - {name: "307", aliases: [], path: peugeot-307, verified: true}
+      - {name: "406", aliases: [], path: peugeot-406, verified: true}
+      - {name: "407", aliases: [], path: peugeot-407, verified: true}
+      - {name: "107", aliases: [], path: peugeot-107, verified: true}
+      - {name: "408", aliases: [], path: arazi-suv-pickup-peugeot-408, verified: true}
+      - {name: Expert, aliases: [], path: minivan-panelvan-peugeot-expert, verified: true}
+      - {name: "205", aliases: [], path: peugeot-205, verified: true}
+      - {name: "405", aliases: [], path: peugeot-405, verified: true}
+      - {name: RCZ, aliases: [], path: peugeot-rcz, verified: true}
+
+  - name: Porsche
+    aliases: []
+    pages: {car: porsche, suv: arazi-suv-pickup-porsche}
+    models:
+      - {name: Cayenne, aliases: [], path: arazi-suv-pickup-porsche-cayenne, verified: true}
+      - {name: Macan, aliases: [], path: arazi-suv-pickup-porsche-macan, verified: true}
+      - {name: Panamera, aliases: [], path: porsche-panamera, verified: true}
+      - {name: "911", aliases: [Carrera, 911 Carrera, 911 Turbo, 911 GT3], path: porsche-911, verified: true}
+      - {name: "718", aliases: [718 Cayman, 718 Boxster, Boxster, Cayman], path: porsche-718, verified: true}
+      - {name: Taycan, aliases: [], path: porsche-taycan, verified: true}
+
+  - name: Renault
+    aliases: []
+    pages: {car: renault, suv: arazi-suv-pickup-renault, van: minivan-panelvan-renault}
+    models:
+      - {name: Clio, aliases: [], path: renault-clio, verified: true}
+      - {name: Megane, aliases: [], path: renault-megane, verified: true}
+      - {name: Symbol, aliases: [], path: renault-symbol, verified: true}
+      - {name: Fluence, aliases: [], path: renault-fluence, verified: true}
+      - {name: Talisman, aliases: [], path: renault-talisman, verified: true}
+      - {name: Taliant, aliases: [], path: renault-taliant, verified: true}
+      - {name: Captur, aliases: [], path: arazi-suv-pickup-renault-captur, verified: true}
+      - {name: Kadjar, aliases: [], path: arazi-suv-pickup-renault-kadjar, verified: true}
+      - {name: Austral, aliases: [], path: arazi-suv-pickup-renault-austral, verified: true}
+      - {name: Koleos, aliases: [], path: arazi-suv-pickup-renault-koleos, verified: true}
+      - {name: Kangoo, aliases: [], path: minivan-panelvan-renault-kangoo, verified: true}
+      - {name: Twingo, aliases: [], path: renault-twingo, verified: true}
+      - {name: Laguna, aliases: [], path: renault-laguna, verified: true}
+      - {name: Zoe, aliases: [ZOE], path: renault-zoe, verified: true}
+      - {name: Scenic, aliases: [Grand Scenic], path: renault-scenic, verified: true}
+      - {name: R 12, aliases: ["12", Renault 12, Toros], path: renault-r-12, verified: true}
+      - {name: Megane E-Tech, aliases: [Megane E-Tech Electric], path: renault-megane-e-tech, verified: true}
+      - {name: R 9, aliases: ["9", Renault 9, Broadway], path: renault-r-9, verified: true}
+      - {name: R 11, aliases: ["11", Renault 11], path: renault-r-11, verified: true}
+      - {name: R 19, aliases: ["19", Renault 19, Europa], path: renault-r-19, verified: true}
+      - {name: Espace, aliases: [], path: renault-espace, verified: true}
+      - {name: Express, aliases: [], path: minivan-panelvan-renault-express, verified: true}
+
+  - name: Rolls-Royce
+    aliases: [Rolls Royce]
+    pages: {car: rolls-royce, suv: arazi-suv-pickup-rolls-royce}
+    models:
+      - {name: Phantom, aliases: [], path: rolls-royce-phantom, verified: true}
+      - {name: Ghost, aliases: [], path: rolls-royce-ghost, verified: true}
+      - {name: Wraith, aliases: [], path: rolls-royce-wraith, verified: true}
+      - {name: Spectre, aliases: [], path: rolls-royce-spectre, verified: true}
+      - {name: Cullinan, aliases: [], path: arazi-suv-pickup-rolls-royce-cullinan, verified: true}
+
+  - name: Seat
+    aliases: []
+    pages: {car: seat, suv: arazi-suv-pickup-seat}
+    models:
+      - {name: Leon, aliases: [], path: seat-leon, verified: true}
+      - {name: Ibiza, aliases: [], path: seat-ibiza, verified: true}
+      - {name: Ateca, aliases: [], path: arazi-suv-pickup-seat-ateca, verified: true}
+      - {name: Arona, aliases: [], path: arazi-suv-pickup-seat-arona, verified: true}
+      - {name: Toledo, aliases: [], path: seat-toledo, verified: true}
+      - {name: Altea, aliases: [], path: seat-altea, verified: true}
+      - {name: Cordoba, aliases: [], path: seat-cordoba, verified: true}
+      - {name: Tarraco, aliases: [], path: arazi-suv-pickup-seat-tarraco, verified: true}
+
+  - name: Skoda
+    aliases: []
+    pages: {car: skoda, suv: arazi-suv-pickup-skoda}
+    models:
+      - {name: Octavia, aliases: [], path: skoda-octavia, verified: true}
+      - {name: Superb, aliases: [], path: skoda-superb, verified: true}
+      - {name: Fabia, aliases: [], path: skoda-fabia, verified: true}
+      - {name: Scala, aliases: [], path: skoda-scala, verified: true}
+      - {name: Kodiaq, aliases: [], path: arazi-suv-pickup-skoda-kodiaq, verified: true}
+      - {name: Karoq, aliases: [], path: arazi-suv-pickup-skoda-karoq, verified: true}
+      - {name: Kamiq, aliases: [], path: arazi-suv-pickup-skoda-kamiq, verified: true}
+      - {name: Rapid, aliases: [], path: skoda-rapid, verified: true}
+      - {name: Yeti, aliases: [], path: arazi-suv-pickup-skoda-yeti, verified: true}
+      - {name: Roomster, aliases: [], path: skoda-roomster, verified: true}
+      - {name: Enyaq, aliases: [Enyaq iV], path: arazi-suv-pickup-skoda-enyaq, verified: true}
+
+  - name: Subaru
+    aliases: []
+    pages: {car: subaru, suv: arazi-suv-pickup-subaru}
+    models:
+      - {name: Impreza, aliases: [], path: subaru-impreza, verified: true}
+      - {name: Forester, aliases: [], path: arazi-suv-pickup-subaru-forester, verified: true}
+      - {name: XV, aliases: [], path: arazi-suv-pickup-subaru-xv, verified: true}
+      - {name: BRZ, aliases: [], path: subaru-brz, verified: true}
+
+  - name: Suzuki
+    aliases: []
+    pages: {car: suzuki, suv: arazi-suv-pickup-suzuki}
+    models:
+      - {name: Vitara, aliases: [], path: arazi-suv-pickup-suzuki-vitara, verified: true}
+      - {name: Swift, aliases: [], path: suzuki-swift, verified: true}
+      - {name: SX4, aliases: [], path: suzuki-sx4, verified: true}
+      - {name: Jimny, aliases: [], path: arazi-suv-pickup-suzuki-jimny, verified: true}
+      - {name: S-Cross, aliases: [SX4 S-Cross], path: arazi-suv-pickup-suzuki-s-cross, verified: true}
+
+  - name: Tesla
+    aliases: []
+    pages: {car: tesla}
+    models:
+      - {name: Model Y, aliases: [], path: tesla-model-y, verified: true}
+      - {name: Model 3, aliases: [], path: tesla-model-3, verified: true}
+      - {name: Model S, aliases: [], path: tesla-model-s, verified: true}
+      - {name: Model X, aliases: [], path: tesla-model-x, verified: true}
+
+  - name: Tofaş
+    aliases: [Fiat Tofas]
+    pages: {car: tofas}
+    models:
+      - {name: Şahin, aliases: [Şahin S], path: tofas-sahin, verified: true}
+      - {name: Doğan, aliases: [], path: tofas-dogan, verified: true}
+      - {name: Kartal, aliases: [], path: tofas-kartal, verified: true}
+      - {name: Serçe, aliases: [], path: tofas-serce, verified: true}
+      - {name: Murat 131, aliases: [], path: tofas-murat-131, verified: true}
+
+  - name: Togg
+    aliases: []
+    pages: {car: togg, suv: arazi-suv-pickup-togg}
+    models:
+      - {name: T10X, aliases: [C-SUV], path: arazi-suv-pickup-togg-t10x, verified: true}
+      - {name: T10F, aliases: [], path: togg-t10f, verified: true}
+
+  - name: Toyota
+    aliases: []
+    pages: {car: toyota, suv: arazi-suv-pickup-toyota, van: minivan-panelvan-toyota}
+    models:
+      - {name: Corolla, aliases: [], path: toyota-corolla, verified: true}
+      - {name: Yaris, aliases: [], path: toyota-yaris, verified: true}
+      - {name: Auris, aliases: [], path: toyota-auris, verified: true}
+      - {name: C-HR, aliases: [], path: arazi-suv-pickup-toyota-c-hr, verified: true}
+      - {name: RAV4, aliases: [], path: arazi-suv-pickup-toyota-rav4, verified: true}
+      - {name: Corolla Cross, aliases: [], path: arazi-suv-pickup-toyota-corolla-cross, verified: true}
+      - {name: Hilux, aliases: [], path: arazi-suv-pickup-toyota-hilux, verified: true}
+      - {name: Yaris Cross, aliases: [], path: arazi-suv-pickup-toyota-yaris-cross, verified: true}
+      - {name: Avensis, aliases: [], path: toyota-avensis, verified: true}
+      - {name: Camry, aliases: [], path: toyota-camry, verified: true}
+      - {name: Land Cruiser, aliases: [Landcruiser], path: arazi-suv-pickup-toyota-land-cruiser, verified: true}
+      - {name: Proace City, aliases: [], path: minivan-panelvan-toyota-proace-city, verified: true}
+      - {name: Supra, aliases: [GR Supra], path: toyota-supra, verified: true}
+      - {name: GT86, aliases: [GR86, GT 86], path: toyota-gt86, verified: true}
+      - {name: Prius, aliases: [], path: toyota-prius, verified: true}
+      - {name: Celica, aliases: [], path: toyota-celica, verified: true}
+
+  - name: Volkswagen
+    aliases: [VW]
+    pages: {car: volkswagen, suv: arazi-suv-pickup-volkswagen, van: minivan-panelvan-volkswagen}
+    models:
+      - {name: Passat, aliases: [], path: volkswagen-passat, verified: true}
+      - {name: Golf, aliases: [Golf GTI, Golf R], path: volkswagen-golf, verified: true}
+      - {name: Polo, aliases: [], path: volkswagen-polo, verified: true}
+      - {name: Jetta, aliases: [], path: volkswagen-jetta, verified: true}
+      - {name: Arteon, aliases: [], path: volkswagen-arteon, verified: true}
+      - {name: Tiguan, aliases: [], path: arazi-suv-pickup-volkswagen-tiguan, verified: true}
+      - {name: T-Roc, aliases: [], path: arazi-suv-pickup-volkswagen-t-roc, verified: true}
+      - {name: T-Cross, aliases: [], path: arazi-suv-pickup-volkswagen-t-cross, verified: true}
+      - {name: Touareg, aliases: [], path: arazi-suv-pickup-volkswagen-touareg, verified: true}
+      - {name: Caddy, aliases: [], path: minivan-panelvan-volkswagen-caddy, verified: true}
+      - {name: Transporter, aliases: [], path: minivan-panelvan-volkswagen-transporter, verified: true}
+      - {name: Scirocco, aliases: [], path: volkswagen-scirocco, verified: true}
+      - {name: Bora, aliases: [], path: volkswagen-bora, verified: true}
+      - {name: Amarok, aliases: [], path: arazi-suv-pickup-volkswagen-amarok, verified: true}
+      - {name: Caravelle, aliases: [], path: minivan-panelvan-volkswagen-caravelle, verified: true}
+      - {name: Crafter, aliases: [], path: minivan-panelvan-volkswagen-crafter, verified: true}
+      - {name: Multivan, aliases: [], path: minivan-panelvan-volkswagen-multivan, verified: true}
+      - {name: ID.4, aliases: [ID4], path: arazi-suv-pickup-volkswagen-id.4, verified: true}
+      - {name: Beetle, aliases: [New Beetle, Kaefer, Kafer, Vosvos], path: volkswagen-beetle, verified: true}
+      - {name: Passat CC, aliases: [CC], path: volkswagen-vw-cc, verified: true}
+      - {name: Up Club, aliases: [Up, up!, e-Up], path: volkswagen-up-club, verified: true}
+      - {name: Vento, aliases: [], path: volkswagen-vento, verified: true}
+      - {name: Touran, aliases: [], path: volkswagen-touran, verified: true}
+      - {name: Sharan, aliases: [], path: volkswagen-sharan, verified: true}
+
+  - name: Volvo
+    aliases: []
+    pages: {car: volvo, suv: arazi-suv-pickup-volvo}
+    models:
+      - {name: S60, aliases: [], path: volvo-s60, verified: true}
+      - {name: S90, aliases: [], path: volvo-s90, verified: true}
+      - {name: V40, aliases: [], path: volvo-v40, verified: true}
+      - {name: XC40, aliases: [], path: arazi-suv-pickup-volvo-xc40, verified: true}
+      - {name: XC60, aliases: [], path: arazi-suv-pickup-volvo-xc60, verified: true}
+      - {name: XC90, aliases: [], path: arazi-suv-pickup-volvo-xc90, verified: true}
+      - {name: S40, aliases: [], path: volvo-s40, verified: true}
+      - {name: S80, aliases: [], path: volvo-s80, verified: true}
+      - {name: V60, aliases: [], path: volvo-v60, verified: true}
+      - {name: C30, aliases: [], path: volvo-c30, verified: true}
+      - {name: EX30, aliases: [], path: arazi-suv-pickup-volvo-ex30, verified: true}

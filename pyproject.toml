@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reels2sahibinden"
+version = "0.1.0"
+description = "Identify the car in an Instagram reel and return a filtered listing-site search link."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115",  # webhook server
+    "httpx>=0.28",
+    "pydantic>=2.11",
+    "python-dotenv>=1.1",
+    "pyyaml>=6.0",
+    "uvicorn>=0.34",  # runs the FastAPI app
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.8"]
+# Only the sample fetching scripts need this.
+samples = ["yt-dlp"]
+# Fetching a reel's video from its link (off by default, see REEL_DOWNLOAD_SENDERS).
+demo = ["yt-dlp"]
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "scripts"]
+addopts = "-m 'not live'"
+markers = ["live: talks to a real external API; not run by default"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+src = [".", "scripts"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
