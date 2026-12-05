@@ -115,6 +115,23 @@ makes:
       - {name: Han, aliases: [], path: byd-han, verified: true}
       - {name: Sealion 7, aliases: [], path: arazi-suv-pickup-byd-sealion-7, verified: true}
 
+  - name: Cadillac
+    aliases: []
+    pages: {car: cadillac, suv: arazi-suv-pickup-cadillac}
+    models:
+      - {name: CTS, aliases: [CTS-V], path: cadillac-cts, verified: true}
+      - {name: CT5, aliases: [CT5-V], path: cadillac-ct5, verified: true}
+      - {name: CT6, aliases: [], path: cadillac-ct6, verified: true}
+      - {name: STS, aliases: [], path: cadillac-sts, verified: true}
+      - {name: BLS, aliases: [], path: cadillac-bls, verified: true}
+      - {name: Seville, aliases: [], path: cadillac-seville, verified: true}
+      - {name: DeVille, aliases: [De Ville, Sedan DeVille, Coupe DeVille], path: cadillac-deville, verified: true}
+      - {name: Eldorado, aliases: [], path: cadillac-eldorado, verified: true}
+      - {name: Fleetwood, aliases: [], path: cadillac-fleetwood, verified: true}
+      - {name: Escalade, aliases: [Escalade ESV, Escalade-V], path: arazi-suv-pickup-cadillac-escalade, verified: true}
+      - {name: SRX, aliases: [], path: arazi-suv-pickup-cadillac-srx, verified: true}
+      - {name: XT5, aliases: [], path: arazi-suv-pickup-cadillac-xt5, verified: true}
+
   - name: Chery
     aliases: [Omoda]
     pages: {suv: arazi-suv-pickup-chery}

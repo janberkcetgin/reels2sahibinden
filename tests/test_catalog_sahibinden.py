@@ -76,6 +76,9 @@ def test_amg_gt_links_its_own_page(make, model, variant):
         ("Mercedes-Benz", "Sprinter", "ticari-araclar-minibus-midibus-mercedes-benz-sprinter"),
         ("BMW", "Z3", "bmw-z-serisi-z3"),
         ("Nissan", "370Z", "nissan-370-z"),
+        ("Cadillac", "Escalade", "arazi-suv-pickup-cadillac-escalade"),
+        ("Cadillac", "CTS-V", "cadillac-cts"),
+        ("Cadillac", "Coupe DeVille", "cadillac-deville"),
     ],
 )
 def test_close_names_link_their_own_page(make, model, path):
